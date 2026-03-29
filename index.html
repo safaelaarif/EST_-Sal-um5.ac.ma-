@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EST Salé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1>EST Salé</h1>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="filieres.html">Filières</a>
+    <a href="actualites.html">Actualités</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay">
+    <h2>Bienvenue à l'EST de Salé</h2>
+    <p>Un espace moderne pour les étudiants</p>
+    <a href="filieres.html"><button>Découvrir</button></a>
+  </div>
+</section>
+
+<section class="cards">
+  <h2>Filières principales</h2>
+  <div class="card-container">
+    <div class="card"><h3>Informatique</h3></div>
+    <div class="card"><h3>Marketing</h3></div>
+    <div class="card"><h3>Gestion</h3></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 EST Salé</p>
+</footer>
+
+<!-- CHATBOT -->
+<script src="//code.tidio.co/XXXX.js" async></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filières</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1>EST Salé</h1>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="filieres.html">Filières</a>
+    <a href="actualites.html">Actualités</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page">
+  <h2>Nos Filières</h2>
+
+  <div class="card-container">
+    <div class="card">
+      <h3>Informatique</h3>
+      <p>Développement web, programmation...</p>
+    </div>
+
+    <div class="card">
+      <h3>Marketing Digital</h3>
+      <p>Stratégie digitale, réseaux sociaux...</p>
+    </div>
+
+    <div class="card">
+      <h3>Gestion</h3>
+      <p>Finance, comptabilité...</p>
+    </div>
+  </div>
+</section>
+
+<script src="//code.tidio.co/XXXX.js" async></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actualités</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1>EST Salé</h1>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="filieres.html">Filières</a>
+    <a href="actualites.html">Actualités</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page">
+  <h2>Actualités</h2>
+
+  <div class="card">
+    <h3>Journée d'intégration</h3>
+    <p>Bienvenue aux nouveaux étudiants 🎉</p>
+  </div>
+
+  <div class="card">
+    <h3>Atelier Marketing</h3>
+    <p>Formation en marketing digital</p>
+  </div>
+
+</section>
+
+<script src="//code.tidio.co/XXXX.js" async></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1>EST Salé</h1>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="filieres.html">Filières</a>
+    <a href="actualites.html">Actualités</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page">
+  <h2>Contact</h2>
+
+  <form>
+    <input type="text" placeholder="Nom" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+<script src="//code.tidio.co/XXXX.js" async></script>
+
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #F5F7FA;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #0A2540;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00AEEF;
+}
+
+/* HERO IMAGE */
+.hero {
+  background: url("images/est.jpg") center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* CARDS */
+.cards, .page {
+  padding: 40px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+input, textarea {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+button {
+  background: #0A2540;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+}
+
+/* FOOTER */
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 15px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+  }
+}
+images/est.jpg 
+</body>
+<script src="//code.tidio.co/XXXX.js" async></script>
+<link rel="stylesheet" href="style.css">
